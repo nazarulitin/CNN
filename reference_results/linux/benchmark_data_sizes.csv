@@ -1,0 +1,4 @@
+﻿percent,train_count,preparation_sec,training_sec,peak_ram_mb,gpu_peak_mb
+25,12000,0.051,2.198,1322.33,
+50,24000,0.079,2.767,1313.6,
+100,48000,0.146,4.825,1315.62,

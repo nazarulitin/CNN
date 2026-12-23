@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-23T00:43:18",
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "processor": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+  "logical_cpu_count": 12,
+  "total_ram_gib": 15.82,
+  "gpu": [],
+  "tensorflow": "2.22.0",
+  "keras": "3.15.1",
+  "optuna": "5.1.0",
+  "numpy": "2.5.3",
+  "scikit_learn": "1.9.1",
+  "pandas": "3.0.5",
+  "matplotlib": "3.11.2",
+  "psutil": "7.2.2",
+  "dataset_source": "local"
+}

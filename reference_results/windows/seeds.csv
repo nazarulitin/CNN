@@ -1,0 +1,2 @@
+﻿seed,epochs_completed,best_epoch,val_loss,val_accuracy,val_macro_f1,training_sec,peak_ram_mb,gpu_peak_mb
+42,10,7,0.23020753264427185,0.9205833333333333,0.9206433465950392,39.448,1253.12,

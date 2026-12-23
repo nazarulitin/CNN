@@ -1,0 +1,173 @@
+{
+  "variant": "V23",
+  "dataset": "Fashion-MNIST",
+  "train_count": 48000,
+  "validation_count": 12000,
+  "data_load_sec": 0.19174800000473624,
+  "data_preparation_sec": 0.23177739999664482,
+  "search": {
+    "completed": 70,
+    "best_trial": 63,
+    "val_macro_f1": 0.8754776341771562,
+    "train_count": 12000,
+    "validation_count": 12000,
+    "epochs_per_trial": 2,
+    "resumed_after": 0,
+    "final_segment_sec": 255.018,
+    "total_training_sec": 206.624
+  },
+  "params": {
+    "depth": 1,
+    "first_filters": 24,
+    "dense_units": 128,
+    "dropout": 0.2,
+    "learning_rate": 0.002875815556378294,
+    "batch_size": 128
+  },
+  "filters": [
+    24
+  ],
+  "main_run": {
+    "seed": 42,
+    "epochs_completed": 10,
+    "best_epoch": 7,
+    "val_loss": 0.23020753264427185,
+    "val_accuracy": 0.9205833333333333,
+    "val_macro_f1": 0.9206433465950392,
+    "training_sec": 39.448,
+    "peak_ram_mb": 1253.12,
+    "gpu_peak_mb": null
+  },
+  "baseline_validation": {
+    "accuracy": 0.6909166666666666,
+    "macro_f1": 0.6863182455032619
+  },
+  "test": {
+    "test_loss": 0.25197315216064453,
+    "test_accuracy": 0.9137,
+    "test_macro_f1": 0.9137573138903565,
+    "test_count": 10000,
+    "confusion_matrix": [
+      [
+        873,
+        0,
+        19,
+        18,
+        5,
+        2,
+        77,
+        0,
+        6,
+        0
+      ],
+      [
+        2,
+        981,
+        0,
+        11,
+        4,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        19,
+        1,
+        840,
+        10,
+        60,
+        0,
+        68,
+        0,
+        2,
+        0
+      ],
+      [
+        11,
+        3,
+        9,
+        932,
+        18,
+        0,
+        26,
+        0,
+        1,
+        0
+      ],
+      [
+        2,
+        1,
+        51,
+        36,
+        834,
+        0,
+        76,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        986,
+        0,
+        6,
+        0,
+        8
+      ],
+      [
+        101,
+        1,
+        48,
+        31,
+        41,
+        0,
+        771,
+        0,
+        7,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        0,
+        980,
+        0,
+        10
+      ],
+      [
+        1,
+        1,
+        1,
+        3,
+        1,
+        1,
+        8,
+        2,
+        982,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        1,
+        37,
+        0,
+        958
+      ]
+    ]
+  }
+}

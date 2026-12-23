@@ -1,0 +1,22 @@
+{
+  "params": {
+    "depth": 1,
+    "first_filters": 24,
+    "dense_units": 128,
+    "dropout": 0.2,
+    "learning_rate": 0.002875815556378294,
+    "batch_size": 128
+  },
+  "filters": [
+    24
+  ],
+  "seed": 42,
+  "epochs_completed": 10,
+  "best_epoch": 7,
+  "val_loss": 0.23020753264427185,
+  "val_accuracy": 0.9205833333333333,
+  "val_macro_f1": 0.9206433465950392,
+  "training_sec": 39.448,
+  "peak_ram_mb": 1253.12,
+  "gpu_peak_mb": null
+}

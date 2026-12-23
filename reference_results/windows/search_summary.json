@@ -1,0 +1,11 @@
+{
+  "completed": 70,
+  "best_trial": 63,
+  "val_macro_f1": 0.8754776341771562,
+  "train_count": 12000,
+  "validation_count": 12000,
+  "epochs_per_trial": 2,
+  "resumed_after": 0,
+  "final_segment_sec": 255.018,
+  "total_training_sec": 206.624
+}

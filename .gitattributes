@@ -1,2 +1,12 @@
-# Auto detect text files and perform LF normalization
 * text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+dataset/*-ubyte binary
+*.npz binary
+*.npy binary
+*.keras binary
+*.webp binary
+*.png binary
+*.pdf binary
+*.docx binary

@@ -1,0 +1,23 @@
+{
+  "train_count": 48000,
+  "validation_count": 12000,
+  "official_test_count": 10000,
+  "validation_fraction": 0.2,
+  "stratified": true,
+  "split_seed": 42,
+  "normalization": "float32 pixel values divided by 255, range [0,1]",
+  "preparation_time_seconds": 0.23177739999664482,
+  "class_names": [
+    "Футболка/топ",
+    "Брюки",
+    "Пуловер",
+    "Платье",
+    "Пальто",
+    "Сандалия",
+    "Рубашка",
+    "Кроссовок",
+    "Сумка",
+    "Ботильон"
+  ],
+  "array_bytes": 220080000
+}

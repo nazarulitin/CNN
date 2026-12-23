@@ -1,0 +1,36 @@
+{
+  "variant": "V23",
+  "dataset": "Fashion-MNIST",
+  "train_count": 48000,
+  "validation_count": 12000,
+  "data_load_sec": 0.11573027000002867,
+  "data_preparation_sec": 0.18275937100003148,
+  "search": null,
+  "params": {
+    "depth": 1,
+    "first_filters": 24,
+    "dense_units": 128,
+    "dropout": 0.2,
+    "learning_rate": 0.002875815556378294,
+    "batch_size": 128
+  },
+  "filters": [
+    24
+  ],
+  "main_run": {
+    "seed": 42,
+    "epochs_completed": 10,
+    "best_epoch": 7,
+    "val_loss": 0.23274849355220795,
+    "val_accuracy": 0.91925,
+    "val_macro_f1": 0.9194464940344222,
+    "training_sec": 45.692,
+    "peak_ram_mb": 1241.62,
+    "gpu_peak_mb": null
+  },
+  "baseline_validation": {
+    "accuracy": 0.6909166666666666,
+    "macro_f1": 0.6863182455032619
+  },
+  "test": null
+}

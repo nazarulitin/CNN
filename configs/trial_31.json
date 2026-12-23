@@ -1,0 +1,8 @@
+{
+  "depth": 1,
+  "first_filters": 32,
+  "dense_units": 128,
+  "dropout": 0.2,
+  "learning_rate": 0.002480050398381016,
+  "batch_size": 128
+}

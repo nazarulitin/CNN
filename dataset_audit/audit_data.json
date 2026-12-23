@@ -1,0 +1,111 @@
+{
+  "files": [
+    {
+      "name": "train-images-idx3-ubyte",
+      "size_bytes": 47040016,
+      "sha256": "c59f468a2f672dc815687fe0f83887768d799fd8a3f3276145d20f83aa44d888"
+    },
+    {
+      "name": "train-labels-idx1-ubyte",
+      "size_bytes": 60008,
+      "sha256": "bad3541b69d912435c50bb6ba87bec294ff4f6a2e1246121d8633921760443d9"
+    },
+    {
+      "name": "t10k-images-idx3-ubyte",
+      "size_bytes": 7840016,
+      "sha256": "5b4141f0afbad91edebe8549f8fcffe087ea10ca49f1dbef5c9a5cd8815ce37b"
+    },
+    {
+      "name": "t10k-labels-idx1-ubyte",
+      "size_bytes": 10008,
+      "sha256": "0402a96d92fd2663957122ceb108a494c5af83dab82d92729df917d7dec38c34"
+    }
+  ],
+  "idx_bytes": 54950048,
+  "train": {
+    "count": 48000,
+    "classes": [
+      4800,
+      4800,
+      4800,
+      4800,
+      4800,
+      4800,
+      4800,
+      4800,
+      4800,
+      4800
+    ],
+    "empty": 0,
+    "unique": 48000,
+    "duplicates": 0,
+    "missing": 0,
+    "low": 0,
+    "high": 255
+  },
+  "validation": {
+    "count": 12000,
+    "classes": [
+      1200,
+      1200,
+      1200,
+      1200,
+      1200,
+      1200,
+      1200,
+      1200,
+      1200,
+      1200
+    ],
+    "empty": 0,
+    "unique": 12000,
+    "duplicates": 0,
+    "missing": 0,
+    "low": 0,
+    "high": 255
+  },
+  "test": {
+    "count": 10000,
+    "classes": [
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000
+    ],
+    "empty": 0,
+    "unique": 10000,
+    "duplicates": 0,
+    "missing": 0,
+    "low": 0,
+    "high": 255
+  },
+  "overlap": {
+    "train_validation": 0,
+    "train_test": 0,
+    "validation_test": 0
+  },
+  "total_unique": 70000,
+  "conflicting_labels": 0,
+  "training_pixel_moments": {
+    "mean": 72.99447648278061,
+    "std": 90.0593388742391
+  },
+  "search_distribution": [
+    1200,
+    1200,
+    1200,
+    1200,
+    1200,
+    1200,
+    1200,
+    1200,
+    1200,
+    1200
+  ]
+}
